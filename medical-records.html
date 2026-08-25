@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Medical Records | CardioCare</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <link
+        rel="stylesheet"
+        href="medical.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard-wrapper">
+
+
+    <aside
+        class="dashboard-sidebar"
+        id="dashboardSidebar"
+    >
+
+
+        <div class="sidebar-brand">
+
+            <a
+                href="medical-records.html"
+                class="brand-logo"
+            >
+
+                <img
+                    src="Assets/BrownLogo.webp"
+                    alt="CardioCare Logo"
+                >
+
+            </a>
+
+        </div>
+
+
+
+        <div class="sidebar-user">
+
+            <div class="sidebar-user-avatar">
+
+                <i class="bi bi-person-fill"></i>
+
+            </div>
+
+            <div class="sidebar-user-info">
+
+                <strong id="sidebarUserName">
+                    Patient
+                </strong>
+
+                <span>
+                    Patient
+                </span>
+
+            </div>
+
+        </div>
+
+
+    
+        <div class="sidebar-section-title">
+            MY HEALTH
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+
+            <a
+                href="user-dashboard.html"
+                class="sidebar-link"
+            >
+
+                <i class="bi bi-grid-1x2-fill"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a
+                href="appointments.html"
+                class="sidebar-link"
+            >
+
+                <i class="bi bi-calendar2-check"></i>
+
+                <span>
+                    My Appointments
+                </span>
+
+            </a>
+
+
+            <a
+                href="medical-records.html"
+                class="sidebar-link active"
+            >
+
+                <i class="bi bi-file-earmark-medical"></i>
+
+                <span>
+                    Medical Records
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <div class="sidebar-section-title">
+            ACCOUNT
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+
+            <a
+                href="profile.html"
+                class="sidebar-link"
+            >
+
+                <i class="bi bi-person"></i>
+
+                <span>
+                    My Profile
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="login.html"
+                class="sidebar-link logout-link"
+                id="logoutButton"
+            >
+
+                <i class="bi bi-box-arrow-right"></i>
+
+                <span>
+                    Logout
+                </span>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+    <main class="dashboard-main">
+
+
+    
+
+     <header class="dashboard-header">
+
+    <div class="header-left">
+
+        <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Open menu"
+        >
+            <i class="bi bi-list"></i>
+        </button>
+
+        <a
+            href="medical-records.html"
+            class="mobile-brand-logo"
+        >
+            <img
+                src="Assets/BrownLogo.webp"
+                alt="CardioCare"
+            >
+        </a>
+
+        <div class="page-title">
+
+            <span>
+                MY HEALTH
+            </span>
+
+            <h1>
+                Medical Records
+            </h1>
+
+        </div>
+
+    </div>
+
+
+    <div class="header-actions">
+
+        <a
+            href="error.html"
+            class="header-icon-btn"
+        >
+            <i class="bi bi-search"></i>
+        </a>
+
+        <a
+            href="error.html"
+            class="header-icon-btn"
+        >
+            <i class="bi bi-bell"></i>
+
+            <span class="notification-dot"></span>
+        </a>
+
+        <a
+            href="error.html"
+            class="header-profile"
+        >
+
+            <div class="header-profile-avatar">
+                <i class="bi bi-person-fill"></i>
+            </div>
+
+            <div>
+
+                <strong id="headerUserName">
+                    Patient
+                </strong>
+
+                <span>
+                    Patient
+                </span>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+        <div class="dashboard-content">
+
+
+            <section class="records-intro">
+
+                <div>
+
+                    <span class="section-label">
+                        YOUR HEALTH
+                    </span>
+
+                    <h2>
+                        Medical Records
+                    </h2>
+
+                    <p>
+                        Securely view and manage your cardiac
+                        health reports, prescriptions, test results
+                        and medical documents.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="error.html"
+                    class="primary-btn"
+                >
+
+                    <i class="bi bi-plus-lg"></i>
+
+                    Request Record
+
+                </a>
+
+            </section>
+
+
+
+            <section class="records-summary">
+
+
+                <div class="summary-card">
+
+                    <div class="summary-icon">
+
+                        <i class="bi bi-file-earmark-medical"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Total Records
+                        </span>
+
+                        <strong>
+                            12
+                        </strong>
+
+                        <small>
+                            Available records
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <div class="summary-icon">
+
+                        <i class="bi bi-heart-pulse"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Heart Reports
+                        </span>
+
+                        <strong>
+                            05
+                        </strong>
+
+                        <small>
+                            Cardiac reports
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <div class="summary-icon">
+
+                        <i class="bi bi-prescription2"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Prescriptions
+                        </span>
+
+                        <strong>
+                            04
+                        </strong>
+
+                        <small>
+                            Active documents
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <div class="summary-icon">
+
+                        <i class="bi bi-calendar-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Last Updated
+                        </span>
+
+                        <strong>
+                            Aug 24
+                        </strong>
+
+                        <small>
+                            2026
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+      <br>
+
+            <section class="records-panel">
+
+
+                <div class="records-panel-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            HEALTH DOCUMENTS
+                        </span>
+
+                        <h3>
+                            Recent Medical Records
+                        </h3>
+
+                    </div>
+
+
+                    <div class="records-filter">
+
+                        <label for="recordFilter">
+                            Filter
+                        </label>
+
+                        <select id="recordFilter">
+
+                            <option value="all">
+                                All Records
+                            </option>
+
+                            <option value="report">
+                                Reports
+                            </option>
+
+                            <option value="prescription">
+                                Prescriptions
+                            </option>
+
+                            <option value="test">
+                                Test Results
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="records-search">
+
+                    <i class="bi bi-search"></i>
+
+                    <input
+                        type="search"
+                        id="recordSearch"
+                        placeholder="Search medical records..."
+                    >
+
+                </div>
+
+
+                <div
+                    class="records-list"
+                    id="recordsList"
+                >
+
+
+                    <article
+                        class="medical-record"
+                        data-type="report"
+                        data-name="cardiology consultation report"
+                    >
+
+                        <div class="record-icon report-icon">
+
+                            <i class="bi bi-heart-pulse"></i>
+
+                        </div>
+
+
+                        <div class="record-content">
+
+                            <div class="record-title-row">
+
+                                <h4>
+                                    Cardiology Consultation Report
+                                </h4>
+
+                                <span class="record-status">
+                                    Completed
+                                </span>
+
+                            </div>
+
+                            <p>
+                                Comprehensive cardiac consultation
+                                and specialist assessment.
+                            </p>
+
+                            <div class="record-meta">
+
+                                <span>
+                                    <i class="bi bi-calendar3"></i>
+                                    Aug 24, 2026
+                                </span>
+
+                                <span>
+                                    <i class="bi bi-person"></i>
+                                    Dr. Anil Sharma
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="record-actions">
+
+                            <a
+                                href="error.html"
+                                class="record-btn view-btn"
+                            >
+
+                                <i class="bi bi-eye"></i>
+
+                                View
+
+                            </a>
+
+                            <a
+                                href="error.html"
+                                class="record-btn download-btn"
+                            >
+
+                                <i class="bi bi-download"></i>
+
+                                Download
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article
+                        class="medical-record"
+                        data-type="test"
+                        data-name="echocardiogram test result"
+                    >
+
+                        <div class="record-icon test-icon">
+
+                            <i class="bi bi-activity"></i>
+
+                        </div>
+
+
+                        <div class="record-content">
+
+                            <div class="record-title-row">
+
+                                <h4>
+                                    Echocardiogram Test Result
+                                </h4>
+
+                                <span class="record-status">
+                                    Available
+                                </span>
+
+                            </div>
+
+                            <p>
+                                Echocardiography report with cardiac
+                                function measurements.
+                            </p>
+
+                            <div class="record-meta">
+
+                                <span>
+                                    <i class="bi bi-calendar3"></i>
+                                    Aug 18, 2026
+                                </span>
+
+                                <span>
+                                    <i class="bi bi-person"></i>
+                                    CardioCare Diagnostics
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="record-actions">
+
+                            <a
+                                href="error.html"
+                                class="record-btn view-btn"
+                            >
+
+                                <i class="bi bi-eye"></i>
+
+                                View
+
+                            </a>
+
+                            <a
+                                href="error.html"
+                                class="record-btn download-btn"
+                            >
+
+                                <i class="bi bi-download"></i>
+
+                                Download
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article
+                        class="medical-record"
+                        data-type="prescription"
+                        data-name="cardiac medication prescription"
+                    >
+
+                        <div class="record-icon prescription-icon">
+
+                            <i class="bi bi-prescription2"></i>
+
+                        </div>
+
+
+                        <div class="record-content">
+
+                            <div class="record-title-row">
+
+                                <h4>
+                                    Cardiac Medication Prescription
+                                </h4>
+
+                                <span class="record-status active">
+                                    Active
+                                </span>
+
+                            </div>
+
+                            <p>
+                                Current medication plan prescribed
+                                by your cardiologist.
+                            </p>
+
+                            <div class="record-meta">
+
+                                <span>
+                                    <i class="bi bi-calendar3"></i>
+                                    Aug 15, 2026
+                                </span>
+
+                                <span>
+                                    <i class="bi bi-person"></i>
+                                    Dr. Anil Sharma
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="record-actions">
+
+                            <a
+                                href="error.html"
+                                class="record-btn view-btn"
+                            >
+
+                                <i class="bi bi-eye"></i>
+
+                                View
+
+                            </a>
+
+                            <a
+                                href="error.html"
+                                class="record-btn download-btn"
+                            >
+
+                                <i class="bi bi-download"></i>
+
+                                Download
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article
+                        class="medical-record"
+                        data-type="test"
+                        data-name="blood pressure blood test"
+                    >
+
+                        <div class="record-icon blood-icon">
+
+                            <i class="bi bi-droplet-half"></i>
+
+                        </div>
+
+
+                        <div class="record-content">
+
+                            <div class="record-title-row">
+
+                                <h4>
+                                    Blood Pressure & Blood Test
+                                </h4>
+
+                                <span class="record-status">
+                                    Available
+                                </span>
+
+                            </div>
+
+                            <p>
+                                Routine cardiovascular health
+                                screening and laboratory results.
+                            </p>
+
+                            <div class="record-meta">
+
+                                <span>
+                                    <i class="bi bi-calendar3"></i>
+                                    Aug 10, 2026
+                                </span>
+
+                                <span>
+                                    <i class="bi bi-building"></i>
+                                    CardioCare Lab
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="record-actions">
+
+                            <a
+                                href="error.html"
+                                class="record-btn view-btn"
+                            >
+
+                                <i class="bi bi-eye"></i>
+
+                                View
+
+                            </a>
+
+                            <a
+                                href="error.html"
+                                class="record-btn download-btn"
+                            >
+
+                                <i class="bi bi-download"></i>
+
+                                Download
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <div
+                    class="records-empty"
+                    id="recordsEmpty"
+                >
+
+                    <i class="bi bi-search"></i>
+
+                    <h4>
+                        No records found
+                    </h4>
+
+                    <p>
+                        Try another search or filter.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+
+       
+            <section class="health-tip">
+
+                <div class="health-tip-icon">
+
+                    <i class="bi bi-heart-pulse-fill"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        HEART HEALTH TIP
+                    </span>
+
+                    <h3>
+                        Keep your medical records up to date.
+                    </h3>
+
+                    <p>
+                        Having your latest reports and prescriptions
+                        available helps your cardiology team provide
+                        better and faster care.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+
+<script src="medical.js"></script>
+
+</body>
+
+</html> 

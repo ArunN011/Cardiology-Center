@@ -1,0 +1,2734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CardioCare | Cardiology</title>
+
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <header class="site-header">
+
+    <nav class="navbar cardio-navbar fixed-top">
+
+        <div class="container-fluid navbar-container">
+
+            
+            <a href="index.html" class="navbar-brand cardio-logo">
+
+                <img
+                    src="Assets/BrownLogo.webp"
+                    alt="Stackly Logo"
+                    class="navbar-logo"
+                >
+
+            </a>
+
+
+            <div class="desktop-navigation">
+
+                <ul class="navbar-nav cardio-nav">
+
+                    <li class="nav-item">
+                        <a
+                            href="index.html"
+                            class="nav-link active"
+                            data-page="home"
+                        >
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            href="services.html"
+                            class="nav-link"
+                            data-page="services"
+                        >
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            href="about.html"
+                            class="nav-link"
+                            data-page="about"
+                        >
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            href="blog.html"
+                            class="nav-link"
+                            data-page="blog"
+                        >
+                            Blog
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            href="contact.html"
+                            class="nav-link"
+                            data-page="contact"
+                        >
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="navbar-actions">
+
+                <a href="login.html" class="login-btn">
+                    Login
+                </a>
+
+                <a href="register.html" class="register-btn">
+                    Register
+                </a>
+
+            </div>
+
+
+            <button
+                class="mobile-menu-btn"
+                id="mobileMenuBtn"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+
+<div
+    class="mobile-overlay"
+    id="mobileOverlay"
+></div>
+
+
+
+<aside
+    class="mobile-navigation"
+    id="mobileNavigation"
+>
+
+    <div class="mobile-menu-header">
+
+      
+        <a
+            href="index.html"
+            class="mobile-logo"
+        >
+
+            <img
+                src="Assets/BrownLogo.webp"
+                alt="Stackly Logo"
+                class="mobile-logo-img"
+            >
+
+        </a>
+
+
+        <button
+            class="mobile-close-btn"
+            id="mobileCloseBtn"
+            type="button"
+            aria-label="Close navigation menu"
+        >
+
+            <i class="bi bi-x-lg"></i>
+
+        </button>
+
+    </div>
+
+
+    <div class="mobile-menu-body">
+
+        <ul class="mobile-nav-list">
+
+            <li>
+                <a
+                    href="index.html"
+                    class="mobile-nav-link active"
+                    data-page="home"
+                >
+
+                    <span>
+                        <i class="bi bi-house"></i>
+                        Home
+                    </span>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </a>
+            </li>
+
+
+            <li>
+                <a
+                    href="services.html"
+                    class="mobile-nav-link"
+                    data-page="services"
+                >
+
+                    <span>
+                        <i class="bi bi-heart-pulse"></i>
+                        Services
+                    </span>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </a>
+            </li>
+
+
+            <li>
+                <a
+                    href="about.html"
+                    class="mobile-nav-link"
+                    data-page="about"
+                >
+
+                    <span>
+                        <i class="bi bi-person"></i>
+                        About
+                    </span>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </a>
+            </li>
+
+
+            <li>
+                <a
+                    href="blog.html"
+                    class="mobile-nav-link"
+                    data-page="blog"
+                >
+
+                    <span>
+                        <i class="bi bi-journal-text"></i>
+                        Blog
+                    </span>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </a>
+            </li>
+
+
+            <li>
+                <a
+                    href="contact.html"
+                    class="mobile-nav-link"
+                    data-page="contact"
+                >
+
+                    <span>
+                        <i class="bi bi-envelope"></i>
+                        Contact
+                    </span>
+
+                    <i class="bi bi-chevron-right"></i>
+
+                </a>
+            </li>
+
+        </ul>
+
+
+      
+        <div class="mobile-auth-buttons">
+
+            <a
+                href="login.html"
+                class="mobile-login-btn"
+            >
+                Login
+            </a>
+
+            <a
+                href="register.html"
+                class="mobile-register-btn"
+            >
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+</aside>
+    
+
+
+
+    <main>
+
+       
+<section class="cardio-hero" id="home">
+
+    <div class="hero-bg-lines"></div>
+
+    <div class="hero-ecg">
+        <svg viewBox="0 0 700 180" preserveAspectRatio="none">
+            <polyline
+                points="0,100 80,100 105,100 125,60 150,145 175,100 230,100
+                260,100 285,40 315,155 345,100 410,100 440,100
+                465,65 490,140 515,100 590,100 620,100 650,100 700,100"
+            />
+        </svg>
+    </div>
+
+   
+    <div class="hero-heart-bg">
+        <i class="bi bi-heart-pulse-fill"></i>
+    </div>
+
+
+    <div class="container hero-container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7 col-xl-7">
+
+                <div class="hero-content">
+
+                  
+                    <div class="hero-badge">
+                        <i class="bi bi-heart-fill"></i>
+                        <span>YOUR HEART, OUR PRIORITY</span>
+                    </div>
+
+
+                    <h1 class="hero-title">
+
+                        Expert Care for a
+
+                        <span>
+                            Healthy Heart
+                        </span>
+
+                    </h1>
+
+
+                    <p class="hero-description">
+                        Comprehensive cardiac care with advanced technology
+                        and compassionate expertise.
+                    </p>
+
+
+                    <div class="hero-actions">
+
+                        <a href="contact.html" class="hero-primary-btn">
+                            Book Appointment
+                        </a>
+
+
+                        <a href="services.html" class="hero-services-btn">
+
+                            <span class="service-arrow">
+                                <i class="bi bi-arrow-right"></i>
+                            </span>
+
+                            <span>
+                                Our Services
+                            </span>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-features">
+
+                        <div class="hero-feature">
+
+                            <i class="bi bi-check-circle"></i>
+
+                            <span>
+                                Expert Cardiologists
+                            </span>
+
+                        </div>
+
+
+                        <div class="hero-feature">
+
+                            <i class="bi bi-check-circle"></i>
+
+                            <span>
+                                Advanced Technology
+                            </span>
+
+                        </div>
+
+
+                        <div class="hero-feature">
+
+                            <i class="bi bi-check-circle"></i>
+
+                            <span>
+                                Patient First Approach
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+    
+            <div class="col-lg-5 col-xl-5">
+
+                <div class="hero-doctor-wrapper">
+
+                 
+                    <div class="hero-doctor">
+
+                        <img
+                            src="Assets/doctor1.webp"
+                            alt="Cardiologist"
+                        >
+
+                    </div>
+
+
+               
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+</section>
+
+
+<section class="cardio-services-section" id="services">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+
+            <div class="col-lg-6">
+
+                <div class="services-visual">
+
+                    <div class="services-circle services-circle-one"></div>
+                    <div class="services-circle services-circle-two"></div>
+
+
+                 
+                    <div class="services-heart-image">
+
+                        <img
+                            src="Assets/heart.webp"
+                            alt="Anatomical human heart"
+                        >
+
+                    </div>
+
+
+             
+                    <div class="services-floating-icon icon-top">
+
+                        <i class="bi bi-heart-pulse"></i>
+
+                    </div>
+
+
+                    <div class="services-floating-icon icon-left">
+
+                        <i class="bi bi-briefcase-medical"></i>
+
+                    </div>
+
+
+                    
+                    <div class="services-floating-icon icon-bottom">
+
+                        <i class="bi bi-activity"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="services-content">
+
+
+                    <div class="services-label">
+
+                        What We Do
+
+                    </div>
+
+                    <h2 class="services-title">
+
+                        Comprehensive Cardiac
+                        <span>Care Services</span>
+
+                    </h2>
+
+
+
+                    <p class="services-description">
+
+                        From prevention to advanced treatment, we offer a
+                        complete range of cardiology services for all your
+                        heart health needs.
+
+                    </p>
+
+
+                   
+
+                    <div class="services-grid">
+
+
+              
+                        <div class="service-item">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-heart-pulse"></i>
+
+                            </div>
+
+                            <div class="service-info">
+
+                                <h3>
+                                    Heart Checkup
+                                </h3>
+
+                                <p>
+                                    Comprehensive heart screening
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                      
+
+                        <div class="service-item">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-heart-arrow"></i>
+
+                            </div>
+
+                            <div class="service-info">
+
+                                <h3>
+                                    Interventional Cardiology
+                                </h3>
+
+                                <p>
+                                    Minimally invasive procedures
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                   
+
+                        <div class="service-item">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-shield-check"></i>
+
+                            </div>
+
+                            <div class="service-info">
+
+                                <h3>
+                                    Preventive Cardiology
+                                </h3>
+
+                                <p>
+                                    Risk assessment & prevention
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                    
+
+                        <div class="service-item">
+
+                            <div class="service-icon">
+
+                                <i class="bi bi-truck-front"></i>
+
+                            </div>
+
+                            <div class="service-info">
+
+                                <h3>
+                                    Emergency Care
+                                </h3>
+
+                                <p>
+                                    24/7 emergency cardiac care
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                  
+
+                    <a
+                        href="error.html"
+                        class="services-cta"
+                    >
+
+                        <span>
+                            View All Services
+                        </span>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="specialist-section" id="specialist">
+
+
+    <div class="specialist-bg-lines"></div>
+
+    <div class="container">
+
+        <div class="row align-items-center g-0">
+
+
+
+            <div class="col-lg-6">
+
+                <div class="specialist-image-wrapper">
+
+                    <div class="specialist-image">
+
+                        <img
+                            src="Assets/doctor9.webp"
+                            alt="Dr. Anil Sharma - Interventional Cardiologist"
+                        >
+
+                    </div>
+
+
+                    <div class="experience-card">
+
+                        <div class="experience-number">
+                            20+
+                        </div>
+
+                        <div class="experience-text">
+                            <span>Years</span>
+                            <strong>Experienced</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-lg-6">
+
+                <div class="specialist-content">
+
+             
+
+                    <div class="specialist-label">
+                        Meet Our Specialist
+                    </div>
+
+
+                    <h2 class="specialist-title">
+                        Dr. Anil Sharma
+                    </h2>
+
+
+           
+
+                    <div class="specialist-qualification">
+                        MD, DM (Cardiology)
+                    </div>
+
+
+          
+
+                    <p class="specialist-position">
+                        Consultant Interventional Cardiologist
+                    </p>
+
+
+
+                    <p class="specialist-description">
+
+                        With over 15 years of experience in interventional
+                        cardiology, Dr. Sharma specialises in complex cardiac
+                        procedures and has helped thousands of patients lead
+                        healthier lives.
+
+                    </p>
+
+
+
+                    <div class="specialist-expertise">
+
+
+
+                        <div class="expertise-column">
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Interventional Cardiology Expert
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Heart Failure Management
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Heart Rhythm Therapy
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Valve Disease Treatment
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Interventional Cardiology Expert
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="expertise-column">
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Coronary Angioplasty
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Preventive Cardiology Specialist
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Complex Angioplasty &amp; Stenting
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Cardiac Rehabilitation Specialist
+                                </span>
+
+                            </div>
+
+
+                            <div class="expertise-item">
+
+                                <i class="bi bi-check-circle"></i>
+
+                                <span>
+                                    Coronary Angioplasty
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                 
+
+                    <a
+                        href="error.html"
+                        class="specialist-button"
+                    >
+                        <span>View Specialist Profile</span>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="why-choose-section" id="why-choose">
+
+    <div class="container">
+
+  
+        <div class="why-heading">
+
+            <div class="why-label">
+                Why Choose Us
+            </div>
+
+            <h2>
+                Advanced Care. Trusted Expertise.
+            </h2>
+
+        </div>
+
+
+
+        <div class="row g-4 why-cards-row">
+
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon-wrapper">
+
+                        <div class="why-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        Expert Doctors
+                    </h3>
+
+
+                    <p>
+                        Highly qualified and experienced
+                        cardiologists providing compassionate
+                        heart care.
+                    </p>
+
+
+                    <a
+                        href="about.html"
+                        class="why-card-link"
+                    >
+
+                        <span>
+                            Learn More
+                        </span>
+
+                        <span class="why-arrow">
+                            <i class="bi bi-arrow-right"></i>
+                        </span>
+
+                    </a>
+
+
+                
+                    <div class="why-card-decoration"></div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon-wrapper">
+
+                        <div class="why-icon">
+                            <i class="bi bi-pc-display"></i>
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        Advanced Technology
+                    </h3>
+
+
+                    <p>
+                        Highly qualified and experienced
+                        cardiologists providing compassionate
+                        heart care.
+                    </p>
+
+
+                    <a
+                        href="services.html"
+                        class="why-card-link"
+                    >
+
+                        <span>
+                            Learn More
+                        </span>
+
+                        <span class="why-arrow">
+                            <i class="bi bi-arrow-right"></i>
+                        </span>
+
+                    </a>
+
+
+                    <div class="why-card-decoration"></div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon-wrapper">
+
+                        <div class="why-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        Personalized Care
+                    </h3>
+
+
+                    <p>
+                        Highly qualified and experienced
+                        cardiologists providing compassionate
+                        heart care.
+                    </p>
+
+
+                    <a
+                        href="contact.html"
+                        class="why-card-link"
+                    >
+
+                        <span>
+                            Learn More
+                        </span>
+
+                        <span class="why-arrow">
+                            <i class="bi bi-arrow-right"></i>
+                        </span>
+
+                    </a>
+
+
+                    <div class="why-card-decoration"></div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="why-card">
+
+                    <div class="why-icon-wrapper">
+
+                        <div class="why-icon">
+                            <i class="bi bi-clock"></i>
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        24/7 Support
+                    </h3>
+
+
+                    <p>
+                        Highly qualified and experienced
+                        cardiologists providing compassionate
+                        heart care.
+                    </p>
+
+
+                    <a
+                        href="contact.html"
+                        class="why-card-link"
+                    >
+
+                        <span>
+                            Learn More
+                        </span>
+
+                        <span class="why-arrow">
+                            <i class="bi bi-arrow-right"></i>
+                        </span>
+
+                    </a>
+
+
+                    <div class="why-card-decoration"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="patient-success-section">
+
+    <div class="patient-success-bg"></div>
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-5">
+
+                <div class="success-content">
+
+                    <span class="success-label">
+                        Our Impact
+                    </span>
+
+                    <h2>
+                        Trusted Care.
+                        <span>Better Heart Health.</span>
+                    </h2>
+
+                    <p>
+                        Every patient deserves compassionate care,
+                        advanced treatment, and a healthier tomorrow.
+                        Our experienced cardiac team is committed to
+                        delivering exceptional outcomes at every step.
+                    </p>
+
+                    <a
+                        href="contact.html"
+                        class="success-btn"
+                    >
+                        Book an Appointment
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-7">
+
+                <div class="success-stats">
+
+                    
+                    <div class="success-stat-card">
+
+                        <div class="success-stat-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+
+                        <div class="success-stat-number">
+                            <span class="counter" data-target="15000">0</span>
+                            <strong>+</strong>
+                        </div>
+
+                        <h3>
+                            Patients Treated
+                        </h3>
+
+                        <p>
+                            Trusted by thousands of patients
+                        </p>
+
+                    </div>
+
+
+                    <div class="success-stat-card">
+
+                        <div class="success-stat-icon">
+                            <i class="bi bi-heart-pulse"></i>
+                        </div>
+
+                        <div class="success-stat-number">
+                            <span class="counter" data-target="98">0</span>
+                            <strong>%</strong>
+                        </div>
+
+                        <h3>
+                            Patient Satisfaction
+                        </h3>
+
+                        <p>
+                            Exceptional patient experience
+                        </p>
+
+                    </div>
+
+
+                    <div class="success-stat-card">
+
+                        <div class="success-stat-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+
+                        <div class="success-stat-number">
+                            <span class="counter" data-target="20">0</span>
+                            <strong>+</strong>
+                        </div>
+
+                        <h3>
+                            Years Experience
+                        </h3>
+
+                        <p>
+                            Excellence in cardiac care
+                        </p>
+
+                    </div>
+
+                    <div class="success-stat-card">
+
+                        <div class="success-stat-icon">
+                            <i class="bi bi-clock-history"></i>
+                        </div>
+
+                        <div class="success-stat-number">
+                            <span class="counter" data-target="24">0</span>
+                            <strong>/7</strong>
+                        </div>
+
+                        <h3>
+                            Emergency Support
+                        </h3>
+
+                        <p>
+                            Care when you need it most
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="cardio-testimonials" id="testimonials">
+
+    <div class="testimonial-orb testimonial-orb-one"></div>
+    <div class="testimonial-orb testimonial-orb-two"></div>
+
+  
+    <div class="testimonial-ecg">
+        <svg
+            viewBox="0 0 1200 120"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+        >
+            <path
+                d="M0,60
+                   L120,60
+                   L145,60
+                   L165,30
+                   L185,90
+                   L205,60
+                   L290,60
+                   L320,60
+                   L345,15
+                   L375,105
+                   L405,60
+                   L520,60
+                   L550,60
+                   L570,35
+                   L590,85
+                   L610,60
+                   L760,60
+                   L790,60
+                   L815,20
+                   L845,100
+                   L875,60
+                   L1000,60
+                   L1030,60
+                   L1050,40
+                   L1070,80
+                   L1090,60
+                   L1200,60"
+            ></path>
+        </svg>
+    </div>
+
+
+    <div class="container">
+
+       
+
+        <div class="testimonial-heading">
+
+            <span class="testimonial-badge">
+                <i class="bi bi-heart-pulse-fill"></i>
+                Patient Stories
+            </span>
+
+            <h2>
+                Care That Makes a
+                <span>Real Difference.</span>
+            </h2>
+
+            <p>
+                Hear from patients who trusted our cardiology
+                specialists for expert treatment, compassionate
+                care, and healthier lives.
+            </p>
+
+        </div>
+
+
+
+
+        <div class="testimonial-carousel">
+
+            <div
+                class="testimonial-track"
+                id="testimonialTrack"
+            >
+
+
+
+                <article class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <div class="testimonial-card-top">
+
+                            <div class="testimonial-patient">
+
+                                <div class="patient-image">
+
+                                    <img
+                                        src="Assets/student3.webp"
+                                        alt="Rajesh Kumar"
+                                    >
+
+                                    <span class="patient-status">
+                                        <i class="bi bi-check"></i>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="patient-details">
+
+                                    <h3>
+                                        Rajesh Kumar
+                                    </h3>
+
+                                    <p>
+                                        Heart Checkup
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+
+                        </div>
+
+
+                        <div class="testimonial-stars">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                            <span>
+                                5.0
+                            </span>
+
+                        </div>
+
+
+
+                        <blockquote>
+
+                            "The entire team made me feel comfortable
+                            throughout my treatment. The doctors explained
+                            everything clearly and provided excellent care."
+
+                        </blockquote>
+
+
+
+                        <div class="testimonial-footer">
+
+                            <span>
+                                Cardiac Health Screening
+                            </span>
+
+                            
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+    
+
+                <article class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <div class="testimonial-card-top">
+
+                            <div class="testimonial-patient">
+
+                                <div class="patient-image">
+
+                                    <img
+                                        src="Assets/student1.webp"
+                                        alt="Priya Menon"
+                                    >
+
+                                    <span class="patient-status">
+                                        <i class="bi bi-check"></i>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="patient-details">
+
+                                    <h3>
+                                        Priya Menon
+                                    </h3>
+
+                                    <p>
+                                        Preventive Cardiology
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+
+                        </div>
+
+
+                        <div class="testimonial-stars">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                            <span>
+                                5.0
+                            </span>
+
+                        </div>
+
+
+                        <blockquote>
+
+                            "I received personalized guidance at every
+                            stage. The staff were extremely supportive
+                            and the whole experience was reassuring."
+
+                        </blockquote>
+
+
+                        <div class="testimonial-footer">
+
+                            <span>
+                                Preventive Cardiac Care
+                            </span>
+
+                          
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+
+                <article class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <div class="testimonial-card-top">
+
+                            <div class="testimonial-patient">
+
+                                <div class="patient-image">
+
+                                    <img
+                                        src="Assets/student2.webp"
+                                        alt="Arjun Patel"
+                                    >
+
+                                    <span class="patient-status">
+                                        <i class="bi bi-check"></i>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="patient-details">
+
+                                    <h3>
+                                        Arjun Patel
+                                    </h3>
+
+                                    <p>
+                                        Interventional Cardiology
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+
+                        </div>
+
+
+                        <div class="testimonial-stars">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                            <span>
+                                5.0
+                            </span>
+
+                        </div>
+
+
+                        <blockquote>
+
+                            "From consultation to recovery, I felt I was
+                            in safe hands. The expertise and attention
+                            to detail were exceptional."
+
+                        </blockquote>
+
+
+                        <div class="testimonial-footer">
+
+                            <span>
+                                Interventional Cardiac Treatment
+                            </span>
+
+                           
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+
+                <article class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <div class="testimonial-card-top">
+
+                            <div class="testimonial-patient">
+
+                                <div class="patient-image">
+
+                                    <img
+                                        src="Assets/image10.webp"
+                                        alt="Meera Krishnan"
+                                    >
+
+                                    <span class="patient-status">
+                                        <i class="bi bi-check"></i>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="patient-details">
+
+                                    <h3>
+                                        Meera Krishnan
+                                    </h3>
+
+                                    <p>
+                                        Heart Consultation
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+
+                        </div>
+
+
+                        <div class="testimonial-stars">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                            <span>
+                                5.0
+                            </span>
+
+                        </div>
+
+
+                        <blockquote>
+
+                            "The doctors listened carefully and explained
+                            every option before beginning my treatment.
+                            I always felt that my concerns mattered."
+
+                        </blockquote>
+
+
+                        <div class="testimonial-footer">
+
+                            <span>
+                                Heart Health Consultation
+                            </span>
+
+                            
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+
+                <article class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <div class="testimonial-card-top">
+
+                            <div class="testimonial-patient">
+
+                                <div class="patient-image">
+
+                                    <img
+                                        src="Assets/doctor8.webp"
+                                        alt="Vikram Rao"
+                                    >
+
+                                    <span class="patient-status">
+                                        <i class="bi bi-check"></i>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="patient-details">
+
+                                    <h3>
+                                        Vikram Rao
+                                    </h3>
+
+                                    <p>
+                                        Cardiac Rehabilitation
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+
+                        </div>
+
+
+                        <div class="testimonial-stars">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                            <span>
+                                5.0
+                            </span>
+
+                        </div>
+
+
+                        <blockquote>
+
+                            "The rehabilitation program completely
+                            changed how I approach my health. The
+                            support from the medical team was outstanding."
+
+                        </blockquote>
+
+
+                        <div class="testimonial-footer">
+
+                            <span>
+                                Cardiac Rehabilitation
+                            </span>
+
+                          
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+
+                <article class="testimonial-slide">
+
+                    <div class="testimonial-card">
+
+                        <div class="testimonial-card-top">
+
+                            <div class="testimonial-patient">
+
+                                <div class="patient-image">
+
+                                    <img
+                                        src="assets/images/patient-06.webp"
+                                        alt="Ananya Iyer"
+                                    >
+
+                                    <span class="patient-status">
+                                        <i class="bi bi-check"></i>
+                                    </span>
+
+                                </div>
+
+
+                                <div class="patient-details">
+
+                                    <h3>
+                                        Ananya Iyer
+                                    </h3>
+
+                                    <p>
+                                        Preventive Cardiology
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="testimonial-quote">
+                                <i class="bi bi-quote"></i>
+                            </div>
+
+                        </div>
+
+
+                        <div class="testimonial-stars">
+
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+
+                            <span>
+                                5.0
+                            </span>
+
+                        </div>
+
+
+                        <blockquote>
+
+                            "I appreciate the personalized attention
+                            and detailed explanation I received.
+                            The entire experience was smooth."
+
+                        </blockquote>
+
+
+                        <div class="testimonial-footer">
+
+                            <span>
+                                Preventive Cardiac Care
+                            </span>
+
+                           
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+
+        
+
+        <div class="testimonial-controls">
+
+            <button
+                class="testimonial-nav testimonial-prev"
+                type="button"
+                aria-label="Previous testimonials"
+            >
+                <i class="bi bi-arrow-left"></i>
+            </button>
+
+
+            <div
+                class="testimonial-pagination"
+                id="testimonialPagination"
+            ></div>
+
+
+            <button
+                class="testimonial-nav testimonial-next"
+                type="button"
+                aria-label="Next testimonials"
+            >
+                <i class="bi bi-arrow-right"></i>
+            </button>
+
+        </div>
+
+
+      
+
+        <div class="testimonial-trust">
+
+            <div class="trust-icon">
+                <i class="bi bi-shield-check"></i>
+            </div>
+
+            <span>
+                Trusted by thousands of patients for compassionate
+                and expert cardiac care.
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="appointment-section" id="appointment">
+
+
+    <div class="appointment-glow appointment-glow-one"></div>
+    <div class="appointment-glow appointment-glow-two"></div>
+
+
+    <div class="container">
+
+        <div class="appointment-wrapper">
+
+        
+
+            <div class="appointment-content">
+
+                <div class="appointment-badge">
+
+                    <i class="bi bi-heart-pulse-fill"></i>
+
+                    <span>
+                        Your Heart Matters
+                    </span>
+
+                </div>
+
+
+                <h2>
+                    Take the First Step
+                    <span>Toward a Healthier Heart.</span>
+                </h2>
+
+
+                <p>
+                    Don't wait for symptoms to become serious.
+                    Schedule a consultation with our experienced
+                    cardiology specialists and take control of
+                    your heart health today.
+                </p>
+
+
+
+                <div class="appointment-benefits">
+
+                    <div class="appointment-benefit">
+
+                        <span class="benefit-icon">
+                            <i class="bi bi-check2"></i>
+                        </span>
+
+                        <span>
+                            Expert Cardiologists
+                        </span>
+
+                    </div>
+
+
+                    <div class="appointment-benefit">
+
+                        <span class="benefit-icon">
+                            <i class="bi bi-check2"></i>
+                        </span>
+
+                        <span>
+                            Advanced Cardiac Care
+                        </span>
+
+                    </div>
+
+
+                    <div class="appointment-benefit">
+
+                        <span class="benefit-icon">
+                            <i class="bi bi-check2"></i>
+                        </span>
+
+                        <span>
+                            Personalized Treatment
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <a
+                    href="#appointment-form"
+                    class="appointment-main-btn"
+                >
+
+                    <span>
+                        Book an Appointment
+                    </span>
+
+                    <i class="bi bi-arrow-right"></i>
+
+                </a>
+
+
+           
+
+                <div class="appointment-emergency">
+
+                    <div class="emergency-icon">
+
+                        <i class="bi bi-telephone-fill"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Need urgent cardiac assistance?
+                        </span>
+
+                        <strong>
+                            +91 98765 43210
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="appointment-form-area">
+
+                <div
+                    class="appointment-form-card"
+                    id="appointment-form"
+                >
+
+
+                    <div class="appointment-form-header">
+
+                        <div class="form-heart-icon">
+
+                            <i class="bi bi-heart-pulse"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Book Your Visit
+                            </h3>
+
+                            <p>
+                                Schedule a consultation with our team
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <form
+                        id="appointmentForm"
+                        novalidate action="error.html"
+                    >
+
+                        <div class="appointment-form-grid">
+
+
+                      
+
+                            <div class="appointment-field">
+
+                                <label for="patientName">
+                                    Full Name
+                                </label>
+
+                                <div class="field-wrapper">
+
+                                    <i class="bi bi-person"></i>
+
+                                    <input
+                                        type="text"
+                                        id="patientName"
+                                        name="patientName"
+                                        placeholder="Enter your name"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                        
+                            <div class="appointment-field">
+
+                                <label for="patientPhone">
+                                    Phone Number
+                                </label>
+
+                                <div class="field-wrapper">
+
+                                    <i class="bi bi-telephone"></i>
+
+                                    <input
+                                        type="tel"
+                                        id="patientPhone"
+                                        name="patientPhone"
+                                        placeholder="Enter phone number"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                          
+
+                            <div class="appointment-field">
+
+                                <label for="patientEmail">
+                                    Email Address
+                                </label>
+
+                                <div class="field-wrapper">
+
+                                    <i class="bi bi-envelope"></i>
+
+                                    <input
+                                        type="email"
+                                        id="patientEmail"
+                                        name="patientEmail"
+                                        placeholder="Enter email address"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="appointment-field">
+
+                                <label for="appointmentService">
+                                    Service
+                                </label>
+
+                                <div class="field-wrapper">
+
+                                    <i class="bi bi-heart-pulse"></i>
+
+                                    <select
+                                        id="appointmentService"
+                                        name="appointmentService"
+                                        required
+                                    >
+
+                                        <option value="">
+                                            Select service
+                                        </option>
+
+                                        <option value="heart-checkup">
+                                            Heart Checkup
+                                        </option>
+
+                                        <option value="preventive">
+                                            Preventive Cardiology
+                                        </option>
+
+                                        <option value="interventional">
+                                            Interventional Cardiology
+                                        </option>
+
+                                        <option value="rehabilitation">
+                                            Cardiac Rehabilitation
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="appointment-field">
+
+                                <label for="appointmentDate">
+                                    Preferred Date
+                                </label>
+
+                                <div class="field-wrapper">
+
+                                    <i class="bi bi-calendar3"></i>
+
+                                    <input
+                                        type="date"
+                                        id="appointmentDate"
+                                        name="appointmentDate"
+                                        required
+                                    >
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="appointment-field">
+
+                                <label for="appointmentTime">
+                                    Preferred Time
+                                </label>
+
+                                <div class="field-wrapper">
+
+                                    <i class="bi bi-clock"></i>
+
+                                    <select
+                                        id="appointmentTime"
+                                        name="appointmentTime"
+                                        required
+                                    >
+
+                                        <option value="">
+                                            Select time
+                                        </option>
+
+                                        <option value="09:00">
+                                            09:00 AM
+                                        </option>
+
+                                        <option value="10:00">
+                                            10:00 AM
+                                        </option>
+
+                                        <option value="11:00">
+                                            11:00 AM
+                                        </option>
+
+                                        <option value="02:00">
+                                            02:00 PM
+                                        </option>
+
+                                        <option value="03:00">
+                                            03:00 PM
+                                        </option>
+
+                                        <option value="04:00">
+                                            04:00 PM
+                                        </option>
+
+                                        <option value="05:00">
+                                            05:00 PM
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="appointment-field appointment-message">
+
+                            <label for="patientMessage">
+                                Message
+                            </label>
+
+                            <div class="field-wrapper">
+
+                                <i class="bi bi-chat-left-text"></i>
+
+                                <textarea
+                                    id="patientMessage"
+                                    name="patientMessage"
+                                    rows="3"
+                                    placeholder="Tell us briefly about your concern"
+                                ></textarea>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <button
+                            type="submit"
+                            class="appointment-submit"
+                        >
+
+                            <span>
+                                Request Appointment
+                            </span>
+
+                            <i class="bi bi-arrow-right"></i>
+
+                        </button>
+
+
+                        <div
+                            class="appointment-success"
+                            id="appointmentSuccess"
+                        >
+
+                            <i class="bi bi-check-circle-fill"></i>
+
+                            <span>
+                                Your appointment request has been received.
+                            </span>
+
+                        </div>
+
+
+                        <p class="appointment-note">
+
+                            <i class="bi bi-shield-check"></i>
+
+                            Your information is kept private and secure.
+
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer class="cardio-footer">
+
+
+    <div class="footer-ecg" aria-hidden="true">
+        <svg viewBox="0 0 1400 100" preserveAspectRatio="none">
+            <path d="
+                M0 50
+                H180
+                L205 50
+                L225 20
+                L245 80
+                L265 50
+                H420
+                L450 50
+                L475 10
+                L505 90
+                L535 50
+                H700
+                L725 50
+                L745 25
+                L765 75
+                L785 50
+                H950
+                L980 50
+                L1000 15
+                L1025 85
+                L1050 50
+                H1180
+                L1200 50
+                L1220 30
+                L1240 70
+                L1260 50
+                H1400
+            "></path>
+        </svg>
+    </div>
+
+
+    <div class="container">
+
+    
+
+        <div class="cardio-footer-main">
+
+
+
+            <div class="footer-brand">
+
+                <a
+                    href="index.html"
+                    class="footer-logo"
+                >
+
+                    <img
+                        src="Assets/BrownLogo.webp"
+                        alt="Cardiology Care"
+                    >
+
+                </a>
+
+
+                <p>
+                    Providing advanced cardiac care with
+                    experienced specialists, modern technology,
+                    and a patient-first approach.
+                </p>
+
+
+
+                <div class="footer-contact">
+
+                    <a
+                        href="error.html"
+                    >
+
+                        <span class="footer-contact-icon">
+                            <i class="bi bi-telephone-fill"></i>
+                        </span>
+
+                        <span>
+                            +91 98765 43210
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="error.html"
+                    >
+
+                        <span class="footer-contact-icon">
+                            <i class="bi bi-envelope-fill"></i>
+                        </span>
+
+                        <span>
+                           support@stackly.com
+                        </span>
+
+                    </a>
+
+
+                    <a
+                        href="error.html"
+                    >
+
+                        <span class="footer-contact-icon">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </span>
+
+                        <span>
+                            Salem, Tamil Nadu
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="blog.html">
+                            Blog
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Patient Care
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="error.html">
+                            Find a Doctor
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Book Appointment
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Heart Checkup
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Emergency Care
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Patient Resources
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Information
+                </h3>
+
+                <ul>
+
+                    <li>
+                        <a href="error.html">
+                            Privacy Policy
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Terms & Conditions
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Medical Disclaimer
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Accessibility
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="error.html">
+                            Sitemap
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-cta">
+
+            <div class="footer-cta-content">
+
+                <div class="footer-cta-icon">
+                    <i class="bi bi-heart-pulse-fill"></i>
+                </div>
+
+                <div>
+
+                    <h3>
+                        Your Heart Deserves the Best Care.
+                    </h3>
+
+                    <p>
+                        Take a proactive step toward better
+                        heart health today.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="error.html"
+                class="footer-cta-button"
+            >
+
+                Book an Appointment
+
+                <i class="bi bi-arrow-up-right"></i>
+
+            </a>
+
+        </div>
+
+
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="footerYear"></span>
+                Stackly. All Rights Reserved.
+            </p>
+
+
+
+            <div class="footer-socials">
+
+                <a
+                    href="error.html"
+                    aria-label="Facebook"
+                    title="Facebook"
+                >
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+
+                <a
+                    href="error.html"
+                    aria-label="Instagram"
+                    title="Instagram"
+                >
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+
+                <a
+                    href="error.html"
+                    aria-label="LinkedIn"
+                    title="LinkedIn"
+                >
+                    <i class="bi bi-linkedin"></i>
+                </a>
+
+
+                <a
+                    href="error.html"
+                    aria-label="Twitter"
+                    title="Twitter"
+                >
+                    <i class="bi bi-twitter-x"></i>
+                </a>
+
+
+                <a
+                    href="error.html"
+                    aria-label="YouTube"
+                    title="YouTube"
+                >
+                    <i class="bi bi-youtube"></i>
+                </a>
+
+            </div>
+
+
+            <p class="footer-made">
+
+                Designed with
+
+                <i class="bi bi-heart-fill"></i>
+
+                for healthier hearts.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    </main>
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+
+    
+    <script src="home.js"></script>
+
+</body>
+</html>

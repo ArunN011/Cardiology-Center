@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Patients | CardioCare</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <link rel="stylesheet" href="patient.css">
+</head>
+
+<body>
+
+<div class="admin-wrapper">
+
+
+    <aside
+        class="admin-sidebar"
+        id="adminSidebar"
+    >
+
+        <div class="sidebar-logo">
+
+            <a href="admin-patients.html">
+                <img
+                    src="Assets/BrownLogo.webp"
+                    alt="CardioCare"
+                >
+            </a>
+
+        </div>
+
+
+        <div class="admin-profile">
+
+            <div class="admin-avatar">
+                <i class="bi bi-person-fill"></i>
+            </div>
+
+            <div class="admin-profile-info">
+
+                <strong id="adminName">
+                    Admin
+                </strong>
+
+                <span>
+                    Administrator
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="sidebar-title">
+            MAIN MENU
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="admin-dashboard.html"
+                class="sidebar-link"
+            >
+                <i class="bi bi-grid-1x2-fill"></i>
+                <span>Dashboard</span>
+            </a>
+
+
+            <a
+                href="patients.html"
+                class="sidebar-link active"
+            >
+                <i class="bi bi-people-fill"></i>
+                <span>Patients</span>
+            </a>
+
+
+        </nav>
+
+
+
+        <div class="sidebar-title">
+            MANAGEMENT
+        </div>
+
+        <nav class="sidebar-nav">
+
+
+            <a
+                href="reports.html"
+                class="sidebar-link"
+            >
+                <i class="bi bi-bar-chart"></i>
+                <span>Reports</span>
+            </a>
+
+        </nav>
+
+
+
+        
+
+        <nav class="sidebar-nav">
+
+           
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="login.html"
+                class="sidebar-link logout-link"
+                id="logoutButton"
+            >
+                <i class="bi bi-box-arrow-right"></i>
+                <span>Logout</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <main class="admin-main">
+
+     
+
+        <header class="admin-header">
+
+            <div class="header-left">
+
+                <button
+                    type="button"
+                    class="mobile-menu-btn"
+                    id="mobileMenuBtn"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                >
+                    <i class="bi bi-list"></i>
+                </button>
+
+
+                <div class="page-heading">
+
+    <a href="admin-patients.html" class="logo-link">
+
+        <img
+            src="Assets/BrownLogo.webp"
+            alt="CardioCare Logo"
+            class="page-heading-logo"
+        >
+
+    </a>
+
+</div>
+
+            </div>
+
+
+            <div class="header-actions">
+
+                <a
+                    href="error.html"
+                    class="header-action"
+                    aria-label="Search"
+                >
+                    <i class="bi bi-search"></i>
+                </a>
+
+
+                <a
+                    href="error.html"
+                    class="header-action notification-btn"
+                    aria-label="Notifications"
+                >
+                    <i class="bi bi-bell"></i>
+                    <small></small>
+                </a>
+
+
+                <div class="header-user">
+                      <a href="error.html">
+                    <div class="header-user-avatar">
+                       
+                        <i class="bi bi-person-fill"></i>
+                       
+                    </div>
+                    </a>
+
+                    <div>
+                        <strong id="headerAdminName">
+                            Admin
+                        </strong>
+
+                        <span>
+                            Administrator
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        
+        <div class="admin-content">
+
+        
+
+            <section class="patients-intro">
+
+                <div>
+
+                    <span class="section-label">
+                        PATIENT CARE
+                    </span>
+
+                    <h2>
+                        Patient Management
+                    </h2>
+
+                    <p>
+                        Manage patient information, appointments,
+                        medical records and cardiac care details.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="error.html"
+                    class="add-patient-btn"
+                >
+                    <i class="bi bi-plus-lg"></i>
+                    Add Patient
+                </a>
+
+            </section>
+
+            <section class="patient-stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Total Patients
+                        </span>
+
+                        <strong>
+                            2,458
+                        </strong>
+
+                        <small>
+                            +12.5% this month
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon pink">
+                        <i class="bi bi-person-plus-fill"></i>
+                    </div>
+
+                    <div>
+
+                        <span>
+                            New Patients
+                        </span>
+
+                        <strong>
+                            126
+                        </strong>
+
+                        <small>
+                            This month
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="bi bi-heart-pulse-fill"></i>
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Active Patients
+                        </span>
+
+                        <strong>
+                            1,842
+                        </strong>
+
+                        <small>
+                            Currently under care
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Today's Visits
+                        </span>
+
+                        <strong>
+                            48
+                        </strong>
+
+                        <small>
+                            Scheduled today
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <section class="patients-panel">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            PATIENT DIRECTORY
+                        </span>
+
+                        <h3>
+                            All Patients
+                        </h3>
+
+                    </div>
+
+
+                    <a
+                        href="error.html"
+                        class="view-all-btn"
+                    >
+                        View Reports
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+
+                <div class="patient-filters">
+
+                    <div class="patient-search">
+
+                        <i class="bi bi-search"></i>
+
+                        <input
+                            type="search"
+                            id="patientSearch"
+                            placeholder="Search patients..."
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+                    <select id="statusFilter">
+
+                        <option value="all">
+                            All Status
+                        </option>
+
+                        <option value="active">
+                            Active
+                        </option>
+
+                        <option value="pending">
+                            Pending
+                        </option>
+
+                        <option value="inactive">
+                            Inactive
+                        </option>
+
+                    </select>
+
+
+                    <a
+                        href="error.html"
+                        class="filter-btn"
+                    >
+                        <i class="bi bi-funnel"></i>
+                        Filter
+                    </a>
+
+                </div>
+
+
+                <div class="patients-table-wrapper">
+
+                    <table class="patients-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Patient
+                                </th>
+
+                                <th>
+                                    Patient ID
+                                </th>
+
+                                <th>
+                                    Age
+                                </th>
+
+                                <th>
+                                    Condition
+                                </th>
+
+                                <th>
+                                    Last Visit
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Action
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="patientTableBody">
+
+                            <tr
+                                data-name="Arunkumarnkl"
+                                data-status="active"
+                            >
+
+                                <td>
+
+                                    <div class="patient-info">
+
+                                        <div class="patient-avatar">
+                                            <i class="bi bi-person-fill"></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Arunkumarnkl
+                                            </strong>
+
+                                            <span>
+                                                arunkumarnkl@gmail.com
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    PT-10248
+                                </td>
+
+
+                                <td>
+                                    27
+                                </td>
+
+
+                                <td>
+                                    Cardiac Checkup
+                                </td>
+
+
+                                <td>
+                                    Aug 24, 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="error.html"
+                                        class="action-btn"
+                                        aria-label="View patient"
+                                    >
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr
+                                data-name="Rajesh Kumar"
+                                data-status="active"
+                            >
+
+                                <td>
+
+                                    <div class="patient-info">
+
+                                        <div class="patient-avatar">
+                                            <i class="bi bi-person-fill"></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Rajesh Kumar
+                                            </strong>
+
+                                            <span>
+                                                rajesh@example.com
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    PT-10247
+                                </td>
+
+
+                                <td>
+                                    46
+                                </td>
+
+
+                                <td>
+                                    Heart Checkup
+                                </td>
+
+
+                                <td>
+                                    Aug 22, 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="error.html"
+                                        class="action-btn"
+                                    >
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr
+                                data-name="Priya Menon"
+                                data-status="pending"
+                            >
+
+                                <td>
+
+                                    <div class="patient-info">
+
+                                        <div class="patient-avatar">
+                                            <i class="bi bi-person-fill"></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Priya Menon
+                                            </strong>
+
+                                            <span>
+                                                priya@example.com
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    PT-10246
+                                </td>
+
+
+                                <td>
+                                    38
+                                </td>
+
+
+                                <td>
+                                    Preventive Cardiology
+                                </td>
+
+
+                                <td>
+                                    Aug 20, 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status pending">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="error.html"
+                                        class="action-btn"
+                                    >
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr
+                                data-name="Arjun Patel"
+                                data-status="active"
+                            >
+
+                                <td>
+
+                                    <div class="patient-info">
+
+                                        <div class="patient-avatar">
+                                            <i class="bi bi-person-fill"></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Arjun Patel
+                                            </strong>
+
+                                            <span>
+                                                arjun@example.com
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    PT-10245
+                                </td>
+
+
+                                <td>
+                                    52
+                                </td>
+
+
+                                <td>
+                                    Interventional Cardiology
+                                </td>
+
+
+                                <td>
+                                    Aug 18, 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status active">
+                                        Active
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="error.html"
+                                        class="action-btn"
+                                    >
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr
+                                data-name="Meena Krishnan"
+                                data-status="inactive"
+                            >
+
+                                <td>
+
+                                    <div class="patient-info">
+
+                                        <div class="patient-avatar">
+                                            <i class="bi bi-person-fill"></i>
+                                        </div>
+
+                                        <div>
+
+                                            <strong>
+                                                Meena Krishnan
+                                            </strong>
+
+                                            <span>
+                                                meena@example.com
+                                            </span>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+
+                                <td>
+                                    PT-10244
+                                </td>
+
+
+                                <td>
+                                    61
+                                </td>
+
+
+                                <td>
+                                    Heart Failure
+                                </td>
+
+
+                                <td>
+                                    Aug 12, 2026
+                                </td>
+
+
+                                <td>
+
+                                    <span class="status inactive">
+                                        Inactive
+                                    </span>
+
+                                </td>
+
+
+                                <td>
+
+                                    <a
+                                        href="error.html"
+                                        class="action-btn"
+                                    >
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+
+                <div
+                    class="mobile-patient-list"
+                    id="mobilePatientList"
+                >
+
+
+                </div>
+
+
+                <div
+                    class="no-results"
+                    id="noResults"
+                >
+                    No patients found.
+                </div>
+
+
+
+                <div class="pagination">
+
+                    <span>
+                        Showing 1–5 of 2,458 patients
+                    </span>
+
+                    <div class="pagination-buttons">
+
+                        <a href="error.html">
+                        <button
+                            type="button"
+                            
+                        >
+                            <i class="bi bi-chevron-left"></i>
+                        </button>
+                        </a>
+                        <a href="error.html">
+                        <button
+                            type="button"
+                            class="current"
+                        >
+                            1
+                        </button>
+                        </a>
+                         <a href="error.html">
+                        <button type="button">
+                            2
+                        </button>
+                        </a>
+                        <a href="error.html">
+                        <button type="button">
+                            3
+                        </button>
+                        </a>
+                         <a href="error.html">
+                        <button type="button">
+                            <i class="bi bi-chevron-right"></i>
+                        </button>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script src="patient.js"></script>
+
+</body>
+</html>
