@@ -7324,6 +7324,7 @@ body.menu-open {
 
     gap:
         15px;
+        margin-top: 15px;
 
     padding:
         13px 14px 13px 23px;
@@ -7455,6 +7456,9 @@ body.menu-open {
         margin-bottom:
             35px;
 
+    }
+    .view-all-doctors{
+        margin-top: 30px;
     }
 
 
